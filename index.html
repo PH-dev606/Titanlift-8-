@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    
+    <!-- SYSTEM SECURITY: CONTENT SECURITY POLICY -->
+    <meta http-equiv="Content-Security-Policy" content="
+      default-src 'self';
+      script-src 'self' 'unsafe-inline' 'unsafe-eval' https://esm.sh https://cdnjs.cloudflare.com;
+      style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+      font-src 'self' https://fonts.gstatic.com;
+      img-src 'self' data: blob: https://cdn.jsdelivr.net;
+      connect-src 'self' https://esm.sh https://generativelanguage.googleapis.com https://cdnjs.cloudflare.com https://ais-dev-77jlytqi2tkd76wiyatlcn-15568721461.us-east1.run.app;
+      worker-src 'self' blob:;
+      object-src 'none';
+      base-uri 'self';
+    ">
+
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#000000" />
+    <title>TitanLift</title>
+    
+    <!-- Updated Icons with cache buster -->
+    <link rel="icon" type="image/png" href="/icon.png?v=2" />
+    <link rel="apple-touch-icon" href="/icon.png?v=2" />
+    
+    <link rel="manifest" href="/manifest.json" />
+    <style>
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      /* Otimizações Mobile para sensação de App Nativo */
+      * {
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        background-color: #000;
+        color: #fff;
+        overscroll-behavior-y: none; /* Previne o efeito elástico/pull-to-refresh indesejado */
+        user-select: none; /* Impede seleção de texto na interface */
+        -webkit-user-select: none;
+        -webkit-touch-callout: none; /* Desabilita menu de toque longo no iOS */
+      }
+      /* Permite interação normal em campos de texto */
+      input, textarea, select, [contenteditable] {
+        user-select: text;
+        -webkit-user-select: text;
+      }
+    </style>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

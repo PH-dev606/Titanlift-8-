@@ -1,0 +1,7 @@
+{
+  "name": "TitanLift",
+  "description": "Rastreador de treinos inteligente com IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
